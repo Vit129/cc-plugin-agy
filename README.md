@@ -1,4 +1,4 @@
-> **Moved.** This plugin now lives in [Vit129/agy-plugin-cc](https://github.com/Vit129/agy-plugin-cc) under [`plugins/cc-for-agy`](https://github.com/Vit129/agy-plugin-cc/tree/main/plugins/cc-for-agy) (v1.9.0+). Install with `agy plugin install <agy-plugin-cc>/plugins/cc-for-agy` or `npm run setup` in that repo. This repository is archived.
+> **Moved.** This plugin now lives in [Vit129/agent-bridge](https://github.com/Vit129/agent-bridge) under [`plugins/cc-for-agy`](https://github.com/Vit129/agent-bridge/tree/main/plugins/cc-for-agy) (v1.9.0+). Install with `agy plugin install <agent-bridge>/plugins/cc-for-agy` or `npm run setup` in that repo. This repository is archived.
 
 # cc-plugin-agy
 
